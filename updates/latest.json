@@ -2,7 +2,7 @@
   "version": "3.1",
   "notes": "עדכון בתוך האפליקציה כמו Ace: בדיקת latest.json, הורדה עם התקדמות ובדיקת שלמות. מצב ניווט מלא: התחל רכיבה, מפה עוקבת, הנחיות קוליות בעברית.",
   "apk": {
-    "url": "https://muse.ai/files/1469365742934127/1804388057337979/8my0e7di8viqjg6kzaf6bse6/derech-v3.1.apk",
+    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v3.1.apk",
     "size": 1049140,
     "sha256": "fc36861d511aa2759a383885d97205f35d12a9890c62599233d619f83c000910"
   },
