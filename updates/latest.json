@@ -1,15 +1,15 @@
 {
-  "version": "1.01",
-  "notes": "גרסה 1.01: מפת לילה קריאה (fiord במקום dark הכמעט-שחור), ניווט landscape קומפקטי עם באנר קטן בצד וסרגל תחתון דק, וכפתורי ניווט מתקפלים — בחוץ רק המצפן ושברון קטן שפותח חיפוש/השתקה/חלופות/הגדרות.",
+  "version": "1.02",
+  "notes": "גרסה 1.02: ניווט בתחושת תלת־ממד בזהות דרך — מצלמה מוטה לפי כיוון הנסיעה, קו מסלול טורקיז זוהר, אופנוע שמטה לתוך פניות עם צל רך, תוויות ומגיני כביש גם בלילה, באנר קומפקטי בפינה וכפתור מרכז עליי במרכז כשגוררים את המפה.",
   "apk": {
+    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.02.apk",
+    "size": 1090262,
+    "sha256": "ab4647afdc72d44358f3419aa883ebe20dfee11c682d4c76e6868bee92eb1e67"
+  },
+  "previous": {
+    "version": "1.01",
     "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.01.apk",
     "size": 1086166,
     "sha256": "e84c5c97df6265a6ab30ed5f578c4e8fe46ed1a816925664c48c920566eda836"
-  },
-  "previous": {
-    "version": "1.0",
-    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.0.apk",
-    "size": 1086166,
-    "sha256": "4360036261abbf88c988217ffdb04ef66d491ff08b147571ee6a744b120182d0"
   }
 }
