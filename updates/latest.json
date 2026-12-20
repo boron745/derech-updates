@@ -1,15 +1,15 @@
 {
-  "version": "1.05",
-  "notes": "גרסה 1.05: תיקון הוספת עצירת דלק/קפה, פחות תקיעות UI, מסכי מסלולים/תחזית/צ׳ק־ליסט, PWA תקין.",
+  "version": "1.06",
+  "notes": "גרסה 1.06: מסך פתיחה ואייקון חדשים עם תמונת האופנועים.",
   "apk": {
+    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.06.apk",
+    "size": 1398570,
+    "sha256": "f8773ffcd88a03d12483f9fc8c1df1fab164fac30befcd72a117c052e69f724b"
+  },
+  "previous": {
+    "version": "1.05",
     "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.05.apk",
     "size": 1094358,
     "sha256": "1ebf6679c51dcb6a8557a0711cbdfffe03e1ceda68a525081437443638c36ae7"
-  },
-  "previous": {
-    "version": "1.04",
-    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.04.apk",
-    "size": 1090262,
-    "sha256": "75bc4d6ffd857f00f3956f915de772452a0847edf4a52915ce47f194fb463ef6"
   }
 }
