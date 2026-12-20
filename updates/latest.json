@@ -1,15 +1,15 @@
 {
-  "version": "4.5",
-  "notes": "גרסה 4.5: בהליכה החץ והמפה פונים לכיוון שאתה מסתכל אליו לפי המצפן, והאפליקציה שולחת התראה כשיש עדכון.",
+  "version": "4.6",
+  "notes": "גרסה 4.6: קישור קטן לאותו מסלול ב־Google Maps, בכרטיס המסלול ובאפשרויות הניווט.",
   "apk": {
+    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v4.6.apk",
+    "size": 1086166,
+    "sha256": "ac1b4bc4b74a7723938adeff310807ceaadb0b3a35ba23a233610a7cbcd6ad9b"
+  },
+  "previous": {
+    "version": "4.5",
     "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v4.5.apk",
     "size": 1082070,
     "sha256": "92b1ffabe34591f3b3ba7af6fb5109852ef12dc6ffb120781f079400edd82002"
-  },
-  "previous": {
-    "version": "4.4",
-    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v4.4.apk",
-    "size": 1082070,
-    "sha256": "8d12602cd6c3b8378b66ee0bba1843f6981ed7d8e6258424a87c1c207b64f9c7"
   }
 }
