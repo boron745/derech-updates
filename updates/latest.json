@@ -1,15 +1,15 @@
 {
-  "version": "1.0",
-  "notes": "גרסה 1.0: איפוס מספור גרסאות (אחרי 4.7, בהמשך 1.01, 1.02). ניווט לאורך קומפקטי בלי חפיפות, מפה חלקה יותר ברכיבה ובזום.",
+  "version": "1.01",
+  "notes": "גרסה 1.01: מפת לילה קריאה (fiord במקום dark הכמעט-שחור), ניווט landscape קומפקטי עם באנר קטן בצד וסרגל תחתון דק, וכפתורי ניווט מתקפלים — בחוץ רק המצפן ושברון קטן שפותח חיפוש/השתקה/חלופות/הגדרות.",
   "apk": {
+    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.01.apk",
+    "size": 1086166,
+    "sha256": "e84c5c97df6265a6ab30ed5f578c4e8fe46ed1a816925664c48c920566eda836"
+  },
+  "previous": {
+    "version": "1.0",
     "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.0.apk",
     "size": 1086166,
     "sha256": "4360036261abbf88c988217ffdb04ef66d491ff08b147571ee6a744b120182d0"
-  },
-  "previous": {
-    "version": "4.7",
-    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v4.7.apk",
-    "size": 1086166,
-    "sha256": "a97bb4ab881aaf3e2fbb8c8d87a49c8429a7b4bd51d6d87fae685780c8f241fc"
   }
 }
