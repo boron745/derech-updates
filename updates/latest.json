@@ -1,15 +1,15 @@
 {
-  "version": "3.5",
-  "notes": "שיפורי ביצועים לניווט חלק בלי תקיעות: פישוט קו המסלול, ציור מוגבל לחלון הנראה ועדכוני UI קלים.",
+  "version": "4.0",
+  "notes": "גרסה 4.0: ניווט יציב ברקע עם GPS חלק, כפתורים גדולים לכפפות, ערכה כהה/בהירה, חיפוש מהיר, מידע גשם, טווח דלק, מגבלת מהירות, הקלטת GPX ושחזור רכיבה.",
   "apk": {
+    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v4.0.apk",
+    "size": 918230,
+    "sha256": "580c81926b74126413bf957565a1b8bfa16939bab98ee057abde5ce4ac63fe17"
+  },
+  "previous": {
+    "version": "3.5",
     "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v3.5.apk",
     "size": 889396,
     "sha256": "4f438bbdf5bd36a15dcb5f433cbd4ec8ff986f21c9517a5bd21cc5de519a137d"
-  },
-  "previous": {
-    "version": "3.4",
-    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v3.4.apk",
-    "size": 889396,
-    "sha256": "83ee9e6fb07f45eafa0e9b123793dcb1f6226f24b34d3e3f2a1f9a45875521ef"
   }
 }
