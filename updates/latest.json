@@ -1,15 +1,15 @@
 {
-  "version": "4.2",
-  "notes": "גרסה 4.2: זום חלק ברכיבה בלי תקיעות, בחירה פשוטה מהיר/נופי, תצוגת הגעה ודלק לפני התחל, וחץ כחול שמסתובב לפי מצפן הטלפון לפני נסיעה (בניווט הכיוון מ-GPS בלבד).",
+  "version": "4.3",
+  "notes": "גרסה 4.3: חיפוש דלק וקפה אמין (מטמון, Photon, שלושה שרתי Overpass, הרחבת חיפוש), ועיצוב חדש בסגנון גוגל מפות: חיפוש צף, צ'יפים, כרטיסי מקום וקרוסלת עצירות.",
   "apk": {
+    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v4.3.apk",
+    "size": 1077974,
+    "sha256": "d227bc984e26826c3e93cc406478a6a7684098c5ba5ecac58d1befd92b9a08d4"
+  },
+  "previous": {
+    "version": "4.2",
     "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v4.2.apk",
     "size": 942806,
     "sha256": "b9402009d796a6e4fa2e5b276b6cf5a967b470ca9cd5c5914d20d2e4b1ac02e2"
-  },
-  "previous": {
-    "version": "4.1",
-    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v4.1.apk",
-    "size": 934614,
-    "sha256": "dfe508709f973215c5eae5837b06e865b96820a9723686d00a8452bc97a254c7"
   }
 }
