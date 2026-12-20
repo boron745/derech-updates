@@ -1,15 +1,15 @@
 {
-  "version": "1.02",
-  "notes": "גרסה 1.02: ניווט בתחושת תלת־ממד בזהות דרך — מצלמה מוטה לפי כיוון הנסיעה, קו מסלול טורקיז זוהר, אופנוע שמטה לתוך פניות עם צל רך, תוויות ומגיני כביש גם בלילה, באנר קומפקטי בפינה וכפתור מרכז עליי במרכז כשגוררים את המפה.",
+  "version": "1.03",
+  "notes": "גרסה 1.03: תיקון דחוף — מפה שטוחה וחלקה בלי תלת־ממד תקוע, האופנוע נשאר מיוחד עם הטיה בפניות וצל רך, זהות דרך טורקיז/ענבר ומפת לילה קריאה.",
   "apk": {
+    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.03.apk",
+    "size": 1090262,
+    "sha256": "297be7efb8cd57e5172e99c67e2cad04d9f30dfa9361496807609bb3a35a832e"
+  },
+  "previous": {
+    "version": "1.02",
     "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.02.apk",
     "size": 1090262,
     "sha256": "ab4647afdc72d44358f3419aa883ebe20dfee11c682d4c76e6868bee92eb1e67"
-  },
-  "previous": {
-    "version": "1.01",
-    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.01.apk",
-    "size": 1086166,
-    "sha256": "e84c5c97df6265a6ab30ed5f578c4e8fe46ed1a816925664c48c920566eda836"
   }
 }
