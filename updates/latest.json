@@ -1,15 +1,15 @@
 {
-  "version": "4.4",
-  "notes": "גרסה 4.4: חיפוש מבין קואורדינטות וקישורי מפות, מצב הליכה ברגל עם קו כחול מנוקד כמו בגוגל מפות, וגופן אחיד לפני הנסיעה ובניווט.",
+  "version": "4.5",
+  "notes": "גרסה 4.5: בהליכה החץ והמפה פונים לכיוון שאתה מסתכל אליו לפי המצפן, והאפליקציה שולחת התראה כשיש עדכון.",
   "apk": {
+    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v4.5.apk",
+    "size": 1082070,
+    "sha256": "92b1ffabe34591f3b3ba7af6fb5109852ef12dc6ffb120781f079400edd82002"
+  },
+  "previous": {
+    "version": "4.4",
     "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v4.4.apk",
     "size": 1082070,
     "sha256": "8d12602cd6c3b8378b66ee0bba1843f6981ed7d8e6258424a87c1c207b64f9c7"
-  },
-  "previous": {
-    "version": "4.3",
-    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v4.3.apk",
-    "size": 1077974,
-    "sha256": "d227bc984e26826c3e93cc406478a6a7684098c5ba5ecac58d1befd92b9a08d4"
   }
 }
