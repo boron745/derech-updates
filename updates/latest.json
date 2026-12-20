@@ -1,15 +1,15 @@
 {
-  "version": "4.1",
-  "notes": "גרסה 4.1: סמני רוכב חדשים — חץ כחול לפני נסיעה ואופנוע לבחירה בניווט, במעבר חלק וגודל לפי זום.",
+  "version": "4.2",
+  "notes": "גרסה 4.2: זום חלק ברכיבה בלי תקיעות — צביטה שברירית מעוגנת לאצבעות, בלי קפיצות ובלי החלפת אריחים באמצע מחווה. לפני נסיעה החץ הכחול מסתובב לפי מצפן הטלפון; בניווט הכיוון מ-GPS בלבד.",
   "apk": {
+    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v4.2.apk",
+    "size": 942806,
+    "sha256": "a775a34f21f7ebda4a25675bbcd4e46bdc174e208ac7710ca06ec4ea593ed938"
+  },
+  "previous": {
+    "version": "4.1",
     "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v4.1.apk",
     "size": 934614,
     "sha256": "dfe508709f973215c5eae5837b06e865b96820a9723686d00a8452bc97a254c7"
-  },
-  "previous": {
-    "version": "4.0",
-    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v4.0.apk",
-    "size": 918230,
-    "sha256": "580c81926b74126413bf957565a1b8bfa16939bab98ee057abde5ce4ac63fe17"
   }
 }
