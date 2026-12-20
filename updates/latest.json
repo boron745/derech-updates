@@ -1,15 +1,15 @@
 {
-  "version": "1.07",
-  "notes": "גרסה 1.07: תצוגת מסלול קומפקטית, המפה נשארת גלויה, בלי כפתורים כפולים.",
+  "version": "1.08",
+  "notes": "גרסה 1.08: מסך פתיחה כ־2.5 שניות.",
   "apk": {
+    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.08.apk",
+    "size": 1402666,
+    "sha256": "df04a2abf7edb509ef64d780e2811e7dbbd3cdcd75af57eccc2c2a2d283ce959"
+  },
+  "previous": {
+    "version": "1.07",
     "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.07.apk",
     "size": 1402666,
     "sha256": "4026b5f75f43cff04f71949d17277589e459c0d9b4d1e559795f4edcdb9e6f6d"
-  },
-  "previous": {
-    "version": "1.06",
-    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.06.apk",
-    "size": 1398570,
-    "sha256": "f8773ffcd88a03d12483f9fc8c1df1fab164fac30befcd72a117c052e69f724b"
   }
 }
