@@ -1,15 +1,15 @@
 {
-  "version": "3.3",
-  "notes": "מצלמת ניווט כמו גוגל מפות: זום קרוב, רוכב בשליש התחתון והכביש קדימה. תנועה חלקה וביצועים טובים יותר, פחות תקיעות.",
+  "version": "3.4",
+  "notes": "סגנון גוגל מפות: חיפוש עם אחרונים וכרטיס מקום, מסלול עם קו עבה ותווית זמן, ניווט עם באנר פנייה, מהירות עגולה וכפתורים עגולים. ביצועים חלקים.",
   "apk": {
+    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v3.4.apk",
+    "size": 889396,
+    "sha256": "83ee9e6fb07f45eafa0e9b123793dcb1f6226f24b34d3e3f2a1f9a45875521ef"
+  },
+  "previous": {
+    "version": "3.3",
     "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v3.3.apk",
     "size": 881204,
     "sha256": "688fb49a66009fe939e3d0539728ae0cb8fcbb7b8e2d47f8a13d56beae9bc546"
-  },
-  "previous": {
-    "version": "3.2",
-    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v3.2.apk",
-    "size": 877108,
-    "sha256": "32c12e5378f22c5a0a5db568f0c9590f2f49f5eeafebbcf49a8c7dc3cd9f2273"
   }
 }
