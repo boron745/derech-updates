@@ -1,15 +1,15 @@
 {
-  "version": "4.0",
-  "notes": "גרסה 4.0: ניווט יציב ברקע עם GPS חלק, כפתורים גדולים לכפפות, ערכה כהה/בהירה, חיפוש מהיר, מידע גשם, טווח דלק, מגבלת מהירות, הקלטת GPX ושחזור רכיבה.",
+  "version": "4.1",
+  "notes": "גרסה 4.1: סמני רוכב חדשים — חץ כחול לפני נסיעה ואופנוע לבחירה בניווט, במעבר חלק וגודל לפי זום.",
   "apk": {
+    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v4.1.apk",
+    "size": 934614,
+    "sha256": "dfe508709f973215c5eae5837b06e865b96820a9723686d00a8452bc97a254c7"
+  },
+  "previous": {
+    "version": "4.0",
     "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v4.0.apk",
     "size": 918230,
     "sha256": "580c81926b74126413bf957565a1b8bfa16939bab98ee057abde5ce4ac63fe17"
-  },
-  "previous": {
-    "version": "3.5",
-    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v3.5.apk",
-    "size": 889396,
-    "sha256": "4f438bbdf5bd36a15dcb5f433cbd4ec8ff986f21c9517a5bd21cc5de519a137d"
   }
 }
