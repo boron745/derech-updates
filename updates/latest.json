@@ -1,15 +1,15 @@
 {
-  "version": "1.03",
-  "notes": "גרסה 1.03: תיקון דחוף — מפה שטוחה וחלקה בלי תלת־ממד תקוע, האופנוע נשאר מיוחד עם הטיה בפניות וצל רך, זהות דרך טורקיז/ענבר ומפת לילה קריאה.",
+  "version": "1.04",
+  "notes": "גרסה 1.04: מצלמה ומחוות — סיבוב בשתי אצבעות, הטיה, בלי פינות שחורות, בלי קפיצות GPS, מעקב לא דורס מגע.",
   "apk": {
+    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.04.apk",
+    "size": 1090262,
+    "sha256": "75bc4d6ffd857f00f3956f915de772452a0847edf4a52915ce47f194fb463ef6"
+  },
+  "previous": {
+    "version": "1.03",
     "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.03.apk",
     "size": 1090262,
     "sha256": "297be7efb8cd57e5172e99c67e2cad04d9f30dfa9361496807609bb3a35a832e"
-  },
-  "previous": {
-    "version": "1.02",
-    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.02.apk",
-    "size": 1090262,
-    "sha256": "ab4647afdc72d44358f3419aa883ebe20dfee11c682d4c76e6868bee92eb1e67"
   }
 }
