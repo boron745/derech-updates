@@ -1,15 +1,15 @@
 {
-  "version": "4.7",
-  "notes": "גרסה 4.7: מפה מהירה ושלמה יותר ברכיבה, אריחי וקטור ו-prefetch לאורך המסלול, וזהות טורקיז-ענבר של דרך.",
+  "version": "1.0",
+  "notes": "גרסה 1.0: איפוס מספור גרסאות (אחרי 4.7, בהמשך 1.01, 1.02). ניווט לאורך קומפקטי בלי חפיפות, מפה חלקה יותר ברכיבה ובזום.",
   "apk": {
+    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.0.apk",
+    "size": 1086166,
+    "sha256": "4360036261abbf88c988217ffdb04ef66d491ff08b147571ee6a744b120182d0"
+  },
+  "previous": {
+    "version": "4.7",
     "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v4.7.apk",
     "size": 1086166,
     "sha256": "a97bb4ab881aaf3e2fbb8c8d87a49c8429a7b4bd51d6d87fae685780c8f241fc"
-  },
-  "previous": {
-    "version": "4.6",
-    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v4.6.apk",
-    "size": 1086166,
-    "sha256": "ac1b4bc4b74a7723938adeff310807ceaadb0b3a35ba23a233610a7cbcd6ad9b"
   }
 }
