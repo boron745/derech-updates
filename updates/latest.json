@@ -1,15 +1,15 @@
 {
-  "version": "4.3",
-  "notes": "גרסה 4.3: חיפוש דלק וקפה אמין (מטמון, Photon, שלושה שרתי Overpass, הרחבת חיפוש), ועיצוב חדש בסגנון גוגל מפות: חיפוש צף, צ'יפים, כרטיסי מקום וקרוסלת עצירות.",
+  "version": "4.4",
+  "notes": "גרסה 4.4: חיפוש מבין קואורדינטות וקישורי מפות, מצב הליכה ברגל עם קו כחול מנוקד כמו בגוגל מפות, וגופן אחיד לפני הנסיעה ובניווט.",
   "apk": {
+    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v4.4.apk",
+    "size": 1082070,
+    "sha256": "8d12602cd6c3b8378b66ee0bba1843f6981ed7d8e6258424a87c1c207b64f9c7"
+  },
+  "previous": {
+    "version": "4.3",
     "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v4.3.apk",
     "size": 1077974,
     "sha256": "d227bc984e26826c3e93cc406478a6a7684098c5ba5ecac58d1befd92b9a08d4"
-  },
-  "previous": {
-    "version": "4.2",
-    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v4.2.apk",
-    "size": 942806,
-    "sha256": "b9402009d796a6e4fa2e5b276b6cf5a967b470ca9cd5c5914d20d2e4b1ac02e2"
   }
 }
