@@ -1,15 +1,15 @@
 {
-  "version": "1.09",
-  "notes": "גרסה 1.09: בלי פינות חשופות בסיבוב, קו מסלול נשמר ב-GPS חלש, שעות פתיחה אמיתיות לעצירות.",
+  "version": "1.10",
+  "notes": "גרסה 1.10: תיקון עדכון שלא קופץ — בדיקה בלי מטמון ובחזרה לאפליקציה.",
   "apk": {
+    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.10.apk",
+    "size": 1402666,
+    "sha256": "8fece522c65f8064a5da6cad7401c7dd8e341244ae3169ba8f1747267e695b0e"
+  },
+  "previous": {
+    "version": "1.09",
     "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.09.apk",
     "size": 1402666,
     "sha256": "5ae918f424abf53a2aac5fc53360cc82bc50952dc90d99382c6d37f925fabc5d"
-  },
-  "previous": {
-    "version": "1.08",
-    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.08.apk",
-    "size": 1402666,
-    "sha256": "df04a2abf7edb509ef64d780e2811e7dbbd3cdcd75af57eccc2c2a2d283ce959"
   }
 }
