@@ -1,15 +1,15 @@
 {
-  "version": "1.25",
-  "notes": "גרסה 1.25: תיקון תקיעות בניווט.",
+  "version": "1.26",
+  "notes": "גרסה 1.26: הורדת עדכון מקבילה ובדיקת עדכון תקופתית.",
   "apk": {
+    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.26.apk",
+    "size": 1493145,
+    "sha256": "945d47efabf06a41512fe7c50df3f0bd3f81bec383f2a999f62ddc27f92c7db5"
+  },
+  "previous": {
+    "version": "1.25",
     "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.25.apk",
     "size": 1489049,
     "sha256": "86c2e938dadb2ac350e30c6c95bb041553599253b59463092ae2e7c381a6b8d4"
-  },
-  "previous": {
-    "version": "1.24",
-    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.24.apk",
-    "size": 1489049,
-    "sha256": "2ed79cad0c73fef0f5e382ab364bb39b41ad5a1414d67dd533f1bd88a5d0df0a"
   }
 }
