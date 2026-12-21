@@ -1,15 +1,15 @@
 {
-  "version": "1.17",
-  "notes": "גרסה 1.17: דרכים כפריות צדדיות, כביש קטן, נוף וג׳ונגל בדרך.",
+  "version": "1.18",
+  "notes": "גרסה 1.18: כרטיס מסלול נקי, פירוט דרכים צדדיות.",
   "apk": {
+    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.18.apk",
+    "size": 1448089,
+    "sha256": "ef9518ef0ddf49fea5143c5458660b612b5b80d3e6b55a5f9595cff6f273d8bd"
+  },
+  "previous": {
+    "version": "1.17",
     "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.17.apk",
     "size": 1448089,
     "sha256": "1c03fd13d2a1c99b3a625c167c04f700dda17afdd042e13714636652265e6df4"
-  },
-  "previous": {
-    "version": "1.16",
-    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.16.apk",
-    "size": 1448089,
-    "sha256": "082edd9fad1bf4e19bc02009cf7bff40e3f595db8551e56685243640a578c7b0"
   }
 }
