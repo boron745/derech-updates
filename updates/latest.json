@@ -1,15 +1,15 @@
 {
-  "version": "1.11",
-  "notes": "גרסה 1.11: לופ מעגלי מהמיקום שלך וחזרה לאותו מקום, ו״לאן היום?״ — 5 שאלות וניחוש יעד עם מסלול מוכן.",
+  "version": "1.12",
+  "notes": "גרסה 1.12: אייקון שלם בתוך העיגול, ואחורה חוזר צעד אחד במקום לצאת מהאפליקציה.",
   "apk": {
+    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.12.apk",
+    "size": 1435801,
+    "sha256": "500b0acd20c3eb1ae08e87313926c3e1e39907c05b7833477356d9343d5607b4"
+  },
+  "previous": {
+    "version": "1.11",
     "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.11.apk",
     "size": 1410858,
     "sha256": "7688a5b93469b462cd38e52f7266b9d6f06f9723e8950cb483be6bb89d660ecc"
-  },
-  "previous": {
-    "version": "1.10",
-    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.10.apk",
-    "size": 1402666,
-    "sha256": "8fece522c65f8064a5da6cad7401c7dd8e341244ae3169ba8f1747267e695b0e"
   }
 }
