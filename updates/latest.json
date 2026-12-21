@@ -1,15 +1,15 @@
 {
-  "version": "1.18",
-  "notes": "גרסה 1.18: כרטיס מסלול נקי, פירוט דרכים צדדיות.",
+  "version": "1.19",
+  "notes": "גרסה 1.19: תיקון RTL, בחירה מרובה, בלי עצירות, זמן מסלול מעגלי, קו כחול נקי.",
   "apk": {
+    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.19.apk",
+    "size": 1452185,
+    "sha256": "b7b4483b10cd8fabfc25b0c3d00930d1088eb6d28c4be65baadf9d7b4e560da6"
+  },
+  "previous": {
+    "version": "1.18",
     "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.18.apk",
     "size": 1448089,
     "sha256": "ef9518ef0ddf49fea5143c5458660b612b5b80d3e6b55a5f9595cff6f273d8bd"
-  },
-  "previous": {
-    "version": "1.17",
-    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.17.apk",
-    "size": 1448089,
-    "sha256": "1c03fd13d2a1c99b3a625c167c04f700dda17afdd042e13714636652265e6df4"
   }
 }
