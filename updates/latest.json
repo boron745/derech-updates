@@ -1,15 +1,15 @@
 {
-  "version": "1.16",
-  "notes": "גרסה 1.16: מחקר UX, ניתוב נופי אמיתי, התראות עדכון.",
+  "version": "1.17",
+  "notes": "גרסה 1.17: דרכים כפריות צדדיות, כביש קטן, נוף וג׳ונגל בדרך.",
   "apk": {
+    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.17.apk",
+    "size": 1448089,
+    "sha256": "1c03fd13d2a1c99b3a625c167c04f700dda17afdd042e13714636652265e6df4"
+  },
+  "previous": {
+    "version": "1.16",
     "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.16.apk",
     "size": 1448089,
     "sha256": "082edd9fad1bf4e19bc02009cf7bff40e3f595db8551e56685243640a578c7b0"
-  },
-  "previous": {
-    "version": "1.15",
-    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.15.apk",
-    "size": 1443993,
-    "sha256": "bd50c72e8ac51477ddd334f6ba02f713b1af42075c2d6a76cd0f9deee4de4447"
   }
 }
