@@ -1,15 +1,15 @@
 {
-  "version": "1.23",
-  "notes": "גרסה 1.23: תיקון קריסת מפה.",
+  "version": "1.24",
+  "notes": "גרסה 1.24: שיפור זום ונוחות מפה.",
   "apk": {
+    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.24.apk",
+    "size": 1489049,
+    "sha256": "2ed79cad0c73fef0f5e382ab364bb39b41ad5a1414d67dd533f1bd88a5d0df0a"
+  },
+  "previous": {
+    "version": "1.23",
     "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.23.apk",
     "size": 1489049,
     "sha256": "20a300a73265026c3c8fb03c199a10cab2179dca0d063e642395867cdf979509"
-  },
-  "previous": {
-    "version": "1.22",
-    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.22.apk",
-    "size": 1489049,
-    "sha256": "2c8a565b317c0989f2cbfb779720c78eee5b91e040bd91ab74ebc91224742488"
   }
 }
