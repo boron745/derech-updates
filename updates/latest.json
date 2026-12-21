@@ -1,15 +1,15 @@
 {
-  "version": "1.29",
-  "notes": "גרסה 1.29: ניקיון וחישוב מסלול מהיר יותר.",
+  "version": "1.30",
+  "notes": "גרסה 1.30: זום־אאוט למבט על המסלול ופחות תקיעות.",
   "apk": {
+    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.30.apk",
+    "size": 1497241,
+    "sha256": "483e617e6f3b2ba59527438d93554a415e16cbb18c90891f732a8b8f8124a8b6"
+  },
+  "previous": {
+    "version": "1.29",
     "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.29.apk",
     "size": 1497241,
     "sha256": "3c5817cbb689b9eaab51a75d11e2e0c3cb4113cf95a833df4aed6fd4d11999aa"
-  },
-  "previous": {
-    "version": "1.28",
-    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.28.apk",
-    "size": 1497241,
-    "sha256": "21264ad7469fd450b1510910fca4cd61d12ee39f4f9d687f25eb1b0768aac0d9"
   }
 }
