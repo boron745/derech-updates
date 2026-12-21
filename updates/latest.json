@@ -1,15 +1,15 @@
 {
-  "version": "1.27",
-  "notes": "גרסה 1.27: טעינה מוקדמת אונליין לאורך המסלול.",
+  "version": "1.28",
+  "notes": "גרסה 1.28: כפתור עדכון בהתראה ובהגדרות.",
   "apk": {
+    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.28.apk",
+    "size": 1497241,
+    "sha256": "21264ad7469fd450b1510910fca4cd61d12ee39f4f9d687f25eb1b0768aac0d9"
+  },
+  "previous": {
+    "version": "1.27",
     "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.27.apk",
     "size": 1497241,
     "sha256": "be428ff0ebbe8dc887dfbdf4e9580022a2d57ea9f4a9b71453a535d39b56f1c0"
-  },
-  "previous": {
-    "version": "1.26",
-    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.26.apk",
-    "size": 1493145,
-    "sha256": "945d47efabf06a41512fe7c50df3f0bd3f81bec383f2a999f62ddc27f92c7db5"
   }
 }
