@@ -1,15 +1,15 @@
 {
-  "version": "1.22",
-  "notes": "גרסה 1.22: מפה קבועה אחת, watchdog לטעינת מפה.",
+  "version": "1.23",
+  "notes": "גרסה 1.23: תיקון קריסת מפה.",
   "apk": {
+    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.23.apk",
+    "size": 1489049,
+    "sha256": "20a300a73265026c3c8fb03c199a10cab2179dca0d063e642395867cdf979509"
+  },
+  "previous": {
+    "version": "1.22",
     "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.22.apk",
     "size": 1489049,
     "sha256": "2c8a565b317c0989f2cbfb779720c78eee5b91e040bd91ab74ebc91224742488"
-  },
-  "previous": {
-    "version": "1.21",
-    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.21.apk",
-    "size": 1489049,
-    "sha256": "01ee4ebe0399670ef53dda16b7275c52559386eac6d0a55082cfb5ca14ef7f22"
   }
 }
