@@ -1,15 +1,15 @@
 {
-  "version": "1.15",
-  "notes": "גרסה 1.15: פוקוס UX, קטע חוזר בהיר ומקווקו, לאן היום עם fallback מיידי, מסלול מוכן ממוזער.",
+  "version": "1.16",
+  "notes": "גרסה 1.16: מחקר UX, ניתוב נופי אמיתי, התראות עדכון.",
   "apk": {
+    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.16.apk",
+    "size": 1448089,
+    "sha256": "082edd9fad1bf4e19bc02009cf7bff40e3f595db8551e56685243640a578c7b0"
+  },
+  "previous": {
+    "version": "1.15",
     "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.15.apk",
     "size": 1443993,
     "sha256": "bd50c72e8ac51477ddd334f6ba02f713b1af42075c2d6a76cd0f9deee4de4447"
-  },
-  "previous": {
-    "version": "1.14",
-    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.14.apk",
-    "size": 1439897,
-    "sha256": "910a551f5e689762b77484f1fdad07fc4ee25f56dbf2c9a2ca1d728122c55c88"
   }
 }
