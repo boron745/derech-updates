@@ -1,15 +1,15 @@
 {
-  "version": "1.28",
-  "notes": "גרסה 1.28: כפתור עדכון בהתראה ובהגדרות.",
+  "version": "1.29",
+  "notes": "גרסה 1.29: ניקיון וחישוב מסלול מהיר יותר.",
   "apk": {
+    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.29.apk",
+    "size": 1497241,
+    "sha256": "3c5817cbb689b9eaab51a75d11e2e0c3cb4113cf95a833df4aed6fd4d11999aa"
+  },
+  "previous": {
+    "version": "1.28",
     "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.28.apk",
     "size": 1497241,
     "sha256": "21264ad7469fd450b1510910fca4cd61d12ee39f4f9d687f25eb1b0768aac0d9"
-  },
-  "previous": {
-    "version": "1.27",
-    "url": "https://raw.githubusercontent.com/boron745/derech-updates/main/updates/derech-v1.27.apk",
-    "size": 1497241,
-    "sha256": "be428ff0ebbe8dc887dfbdf4e9580022a2d57ea9f4a9b71453a535d39b56f1c0"
   }
 }
