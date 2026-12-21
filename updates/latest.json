@@ -1,16 +1,16 @@
 {
-  "version": "2.01",
-  "versionCode": 49,
-  "notes": "Version 2.01: compact autocomplete and timeout improvements.",
+  "version": "2.02",
+  "versionCode": 50,
+  "notes": "Version 2.02.",
   "apk": {
+    "url": "https://github.com/boron745/derech-updates/releases/download/v2.02/derech-v2.02.apk",
+    "size": 89906850,
+    "sha256": "3f99d085c25d3f09331c1518ed79560d902ff0efecf689b8cbafed88b36f75a6"
+  },
+  "previous": {
+    "version": "2.01",
     "url": "https://github.com/boron745/derech-updates/releases/download/v2.01/derech-v2.01.apk",
     "size": 89886294,
     "sha256": "0c95448a5bbbb4b6a0523e9ca6768d5cc6a246fd648aacdb147acf123a1a0c4b"
-  },
-  "previous": {
-    "version": "2.0",
-    "url": "https://github.com/boron745/derech-updates/releases/download/v2.0/derech-v2.0.apk",
-    "size": 89886294,
-    "sha256": "4f8fc56262a6eeb3d1996ab5e25db9b8f10211fcaebd4c8be5ead80749d3d590"
   }
 }
