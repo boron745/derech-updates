@@ -1,16 +1,16 @@
 {
-  "version": "2.34",
-  "versionCode": 82,
-  "notes": "Version 2.34.",
+  "version": "2.35",
+  "versionCode": 83,
+  "notes": "Version 2.35.",
   "apk": {
+    "url": "https://github.com/boron745/derech-updates/releases/download/v2.35/derech-v2.35.apk",
+    "size": 90263921,
+    "sha256": "8e86c4448e224162a3567f40dec21813c2c235d5b50d3299588480c5a77e1d8c"
+  },
+  "previous": {
+    "version": "2.34",
     "url": "https://github.com/boron745/derech-updates/releases/download/v2.34/derech-v2.34.apk",
     "size": 90247537,
     "sha256": "5b7ef0e7a95a12b596bfa366f50f568f536ff1ef0e11dd39cfcf2c3ea3e41c2e"
-  },
-  "previous": {
-    "version": "2.33",
-    "url": "https://github.com/boron745/derech-updates/releases/download/v2.33/derech-v2.33.apk",
-    "size": 90214769,
-    "sha256": "37fb9c7bf91fe1e6dfa4b3e522add28dc23369e4882468dd0de3f975f67eba65"
   }
 }
